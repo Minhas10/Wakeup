@@ -1,6 +1,6 @@
 # Implementation status
 
-Last update: 2026-12-30 (version 0.7.0)
+Last update: 2026-12-30 (version 0.7.1)
 
 | Phase | State |
 |---|---|

@@ -4,7 +4,7 @@ Smart Alarm & Sleep Assistant for Android. *Wake Up Smarter. Sleep Better.*
 
 Offline-first. Every feature is free; ads are the only income. React draws the screens, Kotlin does everything the alarm depends on.
 
-**Status:** version 0.7.0, Phase 7. Alarms, ten missions, the sleep assistant, the wake-up check and the statistics work on an Android 16 emulator. Alarms and the six basic missions were also tested on one real phone, but **not all real phone tests are done**, so do not rely on the alarms yet. See [docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md).
+**Status:** version 0.7.1, Phase 7. Alarms, ten missions, the sleep assistant, the wake-up check and the statistics work on an Android 16 emulator. Alarms and the six basic missions were also tested on one real phone, but **not all real phone tests are done**, so do not rely on the alarms yet. See [docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md).
 
 ## Requirements
 
