@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name" translatable="false">WakeUp</string>
+    <string name="title_activity_main" translatable="false">WakeUp</string>
+    <string name="package_name" translatable="false">com.wakeup.app</string>
+    <string name="custom_url_scheme" translatable="false">com.wakeup.app</string>
+
+    <!-- Alarm notifications. The app language is used, not the phone language. -->
+    <string name="alarm">Alarm</string>
+    <string name="snooze">Snooze</string>
+    <string name="stop">Stop</string>
+    <!-- The lock screen folds the alarm up and hides the buttons behind a small arrow. -->
+    <string name="open_arrow">%1$s. Tap the arrow to stop.</string>
+    <!-- An alarm with wake-up missions has no Stop button, only a slow way out for emergencies. -->
+    <string name="missions_open">Tap here to do your missions and stop the alarm.</string>
+    <string name="emergency">Emergency stop</string>
+    <string name="emergency_wait">Please wait 10 seconds. Then you can stop without the missions.</string>
+    <string name="emergency_ready">Stop without finishing the missions?</string>
+    <string name="emergency_confirm">Stop without missions</string>
+    <string name="snoozed_until">Snoozed until %1$s</string>
+    <string name="test_waiting">Test alarm rings at %1$s</string>
+    <!-- The wake-up check some minutes after the user stopped the alarm. -->
+    <string name="check_waiting">Wake-up check at %1$s</string>
+    <string name="check_title">Are you awake?</string>
+    <string name="check_body">Tap \"I\'m awake\". If you do not answer, the alarm rings again at %1$s.</string>
+    <string name="channel_check">Wake-up check</string>
+    <string name="missed_title">Missed alarm: %1$s</string>
+    <string name="missed_body">It could not ring. The phone was off, the app was stopped, or the clock was changed.</string>
+    <string name="timed_out_title">Alarm not answered: %1$s</string>
+    <string name="timed_out_body">It rang, but nobody stopped it.</string>
+    <string name="channel_ringing">Ringing alarm</string>
+    <string name="channel_fallback">Backup alarm</string>
+    <string name="channel_status">Snoozed and missed alarms</string>
+    <!-- Spoken aloud: the time, then the alarm name. -->
+    <string name="speech">It is %1$s. %2$s</string>
+    <!-- Sleep notifications -->
+    <string name="sleep_on">Sleep tracking is on</string>
+    <string name="sleep_movement">Your phone feels the movement of the bed.</string>
+    <string name="sleep_listening">The microphone listens for snoring. No sound is saved.</string>
+    <string name="sleep_awake">I\'m awake</string>
+    <string name="sleep_sound">Sleep sound is playing</string>
+    <string name="sleep_sound_stop">Stop sound</string>
+    <string name="bedtime_title">Time for bed</string>
+    <string name="bedtime_alarm">Your next alarm: %1$s</string>
+    <string name="bedtime_no_alarm">No alarm is set for tomorrow.</string>
+    <string name="channel_sleep">Sleep tracking and sounds</string>
+    <string name="channel_bedtime">Bedtime reminder</string>
+</resources>

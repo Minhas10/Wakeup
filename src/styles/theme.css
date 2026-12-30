@@ -1,0 +1,50 @@
+/* Light: soft pastel page, glass cards, violet to orange. Dark: black with yellow. */
+:root {
+  color-scheme: light;
+  --color-brand: #7a26e6;
+  --color-on: #ffffff;
+  --color-accent: #6420d6;
+  --color-canvas: #f3effb;
+  --color-surface: #ffffff;
+  --color-ink: #17131f;
+  --color-muted: #5b5570;
+  --color-line: #e2dcef;
+  --color-ok: #16a34a;
+  --color-warn: #d97706;
+  --color-bad: #c81e1e;
+  /* Every part of this gradient is dark enough for white text (4.9:1 or more). */
+  --brand-gradient: linear-gradient(110deg, #6d1ff2, #b3259a 60%, #c9430d);
+  --glass: rgb(255 255 255 / 0.72);
+  --glass-line: rgb(255 255 255 / 0.95);
+  --card-shadow: 0 8px 24px rgb(75 40 130 / 0.08);
+  --page:
+    radial-gradient(90% 45% at 0% 0%, #cdeef3, transparent),
+    radial-gradient(80% 45% at 100% 8%, #e6f3cf, transparent),
+    radial-gradient(90% 50% at 100% 55%, #f6daf0, transparent),
+    radial-gradient(90% 45% at 0% 60%, #d6f1e2, transparent),
+    radial-gradient(100% 40% at 50% 100%, #fdf0d8, transparent),
+    #f3effb;
+  /* Capacitor 8 injects --safe-area-inset-* on Android; env() covers browsers. */
+  --safe-top: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  --safe-bottom: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+}
+
+:root.dark {
+  color-scheme: dark;
+  --color-brand: #ffd60a;
+  --color-on: #141200;
+  --color-accent: #ffd60a;
+  --color-canvas: #0b0b0d;
+  --color-surface: #1b1b1f;
+  --color-ink: #f7f7f8;
+  --color-muted: #a9a8b0;
+  --color-line: #303036;
+  --color-ok: #22c55e;
+  --color-warn: #f59e0b;
+  --color-bad: #f87171;
+  --brand-gradient: linear-gradient(110deg, #ffe14d, #ffc800);
+  --glass: #17171a;
+  --glass-line: #2a2a30;
+  --card-shadow: none;
+  --page: radial-gradient(90% 30% at 50% 0%, #2a2405, transparent), #0b0b0d;
+}

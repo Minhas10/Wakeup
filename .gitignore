@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.log
+.env
+.env.*
+# Signing keys and owner-only ad IDs must never be committed
+*.jks
+*.keystore
+keystore.properties
+admob.properties

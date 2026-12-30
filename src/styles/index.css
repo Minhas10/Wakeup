@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+@import './theme.css';
+@import './animations.css';
+@config '../../tailwind.config.js';
+
+/* The only background of a card is the glass. Another bg- class on the same element would fight with it. */
+@utility card {
+  border: 1px solid var(--glass-line);
+  border-radius: 1.5rem;
+  background: var(--glass);
+  box-shadow: var(--card-shadow);
+}
+
+@utility brand-fill {
+  background: var(--brand-gradient);
+  color: var(--color-on);
+}
+
+@utility page-fill {
+  background: var(--page);
+}
+
+/** Round icon with a soft light at the top. --tone comes from the mission. */
+@utility orb {
+  border-radius: 9999px;
+  background: radial-gradient(circle at 32% 12%, rgb(255 255 255 / 0.4), transparent 48%), var(--tone);
+  box-shadow: inset 0 -6px 10px rgb(0 0 0 / 0.18);
+  color: #ffffff;
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body {
+    background: var(--page);
+    color: var(--color-ink);
+    font-family: Roboto, 'Noto Sans Bengali', system-ui, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+  /*
+   * Hidden inputs (sr-only) are placed absolutely. Without a box of their own they lie far below the screen,
+   * and touching one scrolls the whole app with the bottom menu.
+   */
+  main, label { position: relative; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--color-accent); outline-offset: 2px; }
+}

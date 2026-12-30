@@ -1,0 +1,16 @@
+@keyframes page-in {
+  /* No transform here: it would move the round New alarm button, which is fixed to the screen. */
+  from { opacity: 0; }
+}
+
+.page-in { animation: page-in 180ms ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+@keyframes ring-pulse {
+  50% { transform: scale(1.12); }
+}
+
+.ring-pulse { animation: ring-pulse 1.2s ease-in-out infinite; }
